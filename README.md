@@ -2,6 +2,8 @@
 
 > Inspired by: [I tested 21 small LLMs on tool-calling judgment](https://www.reddit.com/r/LocalLLaMA/comments/1r4ie8z/) by u/MikeNonect on r/LocalLLaMA
 
+[📄 View Report](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/ASpiderA-bot/small-llm-toolcalling-benchmark/main/LLM_ToolCalling_Benchmark_Report.pdf)
+
 Testing 6 small LLMs on agent tool-routing judgment across 12 prompt scenarios.
 
 ## Models Tested
